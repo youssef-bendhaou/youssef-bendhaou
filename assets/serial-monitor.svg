@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" role="img" aria-label="Serial monitor: Zephyr, QNX, STM32 and ESP32 ready, coffee low, goal PFE, start February 2027">
+<style>text{font:15px Consolas,Menlo,"Liberation Mono",monospace}@keyframes k0{0%,6%{opacity:0}6.5%,97%{opacity:1}100%{opacity:0}}.l0{animation:k0 9s infinite}@keyframes k1{0%,13%{opacity:0}13.5%,97%{opacity:1}100%{opacity:0}}.l1{animation:k1 9s infinite}@keyframes k2{0%,20%{opacity:0}20.5%,97%{opacity:1}100%{opacity:0}}.l2{animation:k2 9s infinite}@keyframes k3{0%,27%{opacity:0}27.5%,97%{opacity:1}100%{opacity:0}}.l3{animation:k3 9s infinite}@keyframes k4{0%,34%{opacity:0}34.5%,97%{opacity:1}100%{opacity:0}}.l4{animation:k4 9s infinite}@keyframes k5{0%,41%{opacity:0}41.5%,97%{opacity:1}100%{opacity:0}}.l5{animation:k5 9s infinite}@keyframes k6{0%,48%{opacity:0}48.5%,97%{opacity:1}100%{opacity:0}}.l6{animation:k6 9s infinite}@keyframes k7{0%,55%{opacity:0}55.5%,97%{opacity:1}100%{opacity:0}}.l7{animation:k7 9s infinite}
+@keyframes kp{0%,64%{opacity:0}64.5%,97%{opacity:1}100%{opacity:0}}.p{animation:kp 9s infinite}
+@keyframes c{50%{opacity:0}}.c{animation:c 1s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){g,.c{animation:none!important}}</style>
+<rect width="300" height="380" rx="12" fill="#10211E"/>
+<path d="M0 12a12 12 0 0 1 12-12h276a12 12 0 0 1 12 12v36H0z" fill="#1B332E"/>
+<text x="22" y="30" fill="#9DB5AF">COM5  115200 8N1</text>
+<g class="l0"><text x="22" y="88" fill="#6F8F87">[0.00]</text><text x="96" y="88" fill="#EAF2EF">boot</text><text x="278" y="88" text-anchor="end" fill="#7FD6A8">ok</text></g>
+<g class="l1"><text x="22" y="119" fill="#6F8F87">[0.12]</text><text x="96" y="119" fill="#EAF2EF">zephyr</text><text x="278" y="119" text-anchor="end" fill="#7FD6A8">ready</text></g>
+<g class="l2"><text x="22" y="150" fill="#6F8F87">[0.31]</text><text x="96" y="150" fill="#EAF2EF">qnx</text><text x="278" y="150" text-anchor="end" fill="#7FD6A8">ready</text></g>
+<g class="l3"><text x="22" y="181" fill="#6F8F87">[0.58]</text><text x="96" y="181" fill="#EAF2EF">stm32</text><text x="278" y="181" text-anchor="end" fill="#7FD6A8">ready</text></g>
+<g class="l4"><text x="22" y="212" fill="#6F8F87">[0.74]</text><text x="96" y="212" fill="#EAF2EF">esp32</text><text x="278" y="212" text-anchor="end" fill="#7FD6A8">ready</text></g>
+<g class="l5"><text x="22" y="243" fill="#6F8F87">[0.90]</text><text x="96" y="243" fill="#EAF2EF">coffee</text><text x="278" y="243" text-anchor="end" fill="#FF9A5C">LOW</text></g>
+<g class="l6"><text x="22" y="274" fill="#6F8F87">[1.04]</text><text x="96" y="274" fill="#EAF2EF">goal</text><text x="278" y="274" text-anchor="end" fill="#7FD6A8">PFE</text></g>
+<g class="l7"><text x="22" y="305" fill="#6F8F87">[1.05]</text><text x="96" y="305" fill="#EAF2EF">start</text><text x="278" y="305" text-anchor="end" fill="#7FD6A8">02/2027</text></g>
+<g class="p"><text x="22" y="349" fill="#FF9A5C">&gt; hire_me()</text><rect class="c" x="126" y="336" width="9" height="16" fill="#FF9A5C"/></g>
+</svg>
