@@ -1,52 +1,76 @@
-<p>
+<h2 align="center">⚡ It works on my board. Next step: yours, over the air.</h2>
+
+<table>
+<tr>
+<td width="35%" align="center" valign="middle">
+<img src="assets/serial-monitor.svg" width="250" alt="Animated serial monitor: Zephyr, QNX, STM32 and ESP32 ready, coffee low, internship goal February 2027">
+</td>
+<td width="65%" valign="top">
+<h3>🎓 Youssef Ben Dhaou | Embedded Software</h3>
+<p>Final-year engineering student at ENISo, Tunisia.<br>Two embedded software internships at Capgemini Engineering.</p>
+<p>🎯 <b>Looking for a 4 to 6 month internship (PFE) from February 2027.</b></p>
+<p>🏭 <b><a href="https://github.com/youssef-bendhaou/PREDICT_MOTOR">PredictMotor</a></b> Listens to a motor before it breaks: vibration, speed, current and temperature, on Zephyr and ESP32.</p>
+<p>🛡️ <b><a href="https://github.com/youssef-bendhaou/qnx-neutrino-automotive-cockpit">Fault-tolerant QNX system</a></b> I crash one process on purpose. The critical one doesn't notice.</p>
+<p>📡 <b><a href="https://github.com/youssef-bendhaou/stm32-fota-project">STM32 firmware over the air</a></b> A custom bootloader, because walking to the board with a cable is overrated.</p>
+<p>📟 <b><a href="https://github.com/youssef-bendhaou/ZEPHYR">Zephyr sensor display</a></b> A motion sensor on a Nokia 5110 screen. No Snake yet, see below.</p>
+<p>🔋 Power mode: <code>Always On</code><br>
+🐞 Debugger: <code>Attached</code><br>
+🌍 Relocation: <code>Worldwide or Remote</code></p>
+</td>
+</tr>
+</table>
+
+## 🌐 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/youssef-ben-dhaou1)
+
+## 💼 Experience
+
+**Embedded software intern, Capgemini Engineering** · June to September 2026<br>
+Real-time, fault-tolerant software on QNX Neutrino: message-passing IPC, watchdog, automatic restart, fault-injection tests.
+
+**Embedded software intern, Capgemini Engineering** · June to August 2025<br>
+Firmware over the air: bare-metal STM32 bootloader in C, with an ESP32 gateway over Wi-Fi and MQTT.
+
+## 💻 Tech Stack
+
+**Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-B5531C?style=for-the-badge)
+
+**Embedded**
+
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Zephyr](https://img.shields.io/badge/Zephyr-7929D2?style=for-the-badge)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-3C7A3E?style=for-the-badge)
+![QNX](https://img.shields.io/badge/QNX-1F2A44?style=for-the-badge&logo=blackberry&logoColor=white)
+
+**Protocols**
+
+![UART](https://img.shields.io/badge/UART-555555?style=for-the-badge)
+![SPI](https://img.shields.io/badge/SPI-00797F?style=for-the-badge)
+![I2C](https://img.shields.io/badge/I2C-00599C?style=for-the-badge)
+![CAN](https://img.shields.io/badge/CAN-8A4B08?style=for-the-badge)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-C93A20?style=for-the-badge&logo=git&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1D74B8?style=for-the-badge&logo=docker&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-C2570C?style=for-the-badge&logo=grafana&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-0E6FA3?style=for-the-badge&logo=influxdb&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Altium](https://img.shields.io/badge/Altium-7A6A2F?style=for-the-badge)
+
+## 🐍 My Contributions
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Youssef Ben Dhaou, embedded software and firmware: STM32, ESP32, Zephyr, QNX" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/youssef-bendhaou/youssef-bendhaou/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/youssef-bendhaou/youssef-bendhaou/output/github-snake.svg" alt="Snake eating my GitHub contribution graph" width="100%">
 </picture>
-</p>
-
-I write firmware and real-time software: bootloaders, sensor drivers, and systems that keep running when one part fails. I am a final-year engineering student in industrial electronics at ENISo (Sousse, Tunisia), with two embedded software internships at Capgemini Engineering.
-
-**Looking for a 4 to 6 month end-of-studies internship from February 2027** in embedded software, firmware or IoT. Open to relocation worldwide, or remote.
-
-**[Contact me on LinkedIn](https://www.linkedin.com/in/youssef-ben-dhaou1)**
-
-## Selected projects
-
-**[PredictMotor](https://github.com/youssef-bendhaou/PREDICT_MOTOR)**<br>
-Motor test bench for predictive maintenance. The firmware measures vibration, speed, current and temperature; a monitoring server, currently fed by a simulator, stores and displays them live.<br>
-`C` `Zephyr` `ESP32` `MQTT` `InfluxDB` `Grafana` `Docker`
-
-**[Fault-tolerant system on QNX](https://github.com/youssef-bendhaou/qnx-neutrino-automotive-cockpit)**<br>
-Isolated processes that exchange data by message passing. A crashed or frozen process is detected and restarted while the critical one keeps running.<br>
-`C` `QNX Neutrino` `IPC` `SCHED_FIFO` `HAM`
-
-**[STM32 firmware over the air](https://github.com/youssef-bendhaou/stm32-fota-project)**<br>
-Custom STM32 bootloader that receives new firmware from an ESP32 gateway, writes it to Flash and starts it.<br>
-`C` `C++` `STM32F401` `ESP32` `UART` `MQTT`
-
-**[Zephyr sensor display](https://github.com/youssef-bendhaou/ZEPHYR)**<br>
-Reads an MPU6050 motion sensor and draws on a Nokia 5110 screen, with a minimal PCD8544 display driver included.<br>
-`C` `Zephyr` `Devicetree` `I2C` `SPI`
-
-## Experience
-
-**Embedded software intern, Capgemini Engineering** · Tunis · June to September 2026<br>
-Real-time, fault-tolerant software on QNX Neutrino: process isolation, message-passing IPC, watchdog with automatic restart, fault-injection tests.
-
-**Embedded software intern, Capgemini Engineering** · Tunis · June to August 2025<br>
-Firmware over the air: bare-metal STM32 bootloader in C, with an ESP32 receiving the firmware over Wi-Fi and MQTT.
-
-## Tools I use
-
-- **Languages:** C, C++, Python, MATLAB
-- **Real-time systems:** Zephyr, FreeRTOS, QNX Neutrino
-- **Hardware:** STM32, ESP32, Raspberry Pi, ST-Link/SWD, logic analyzer, Altium
-- **Protocols:** UART, SPI, I2C, CAN, MQTT
-- **Build and data:** Git, CMake, Docker, InfluxDB, Grafana
-
-**Learning now:** embedded Linux with [Buildroot](https://github.com/youssef-bendhaou/buildroot-youssef), and machine learning on microcontrollers (TinyML).
-
-**Languages spoken:** Arabic (native), French and English (professional).
-
-The signal in the banner is my first name, sent as UART 8N1 frames.
